@@ -1,3 +1,6 @@
+## Choosing an Interface
+Binder supports [several user interfaces](https://mybinder.readthedocs.io/en/latest/using.html#choose-from-multiple-user-interfaces).
+
 ### Jupyter Lab
 Jupyter Lab should be used for lessons that involve Python or (only) shell commands (*exception: for "simple" lessons, [nteract](https://mybinder.readthedocs.io/en/latest/howto/user_interface.html?highlight=nteract#nteract) may provide a more visually-appealing---though less featureful---interface to ipynb files than Jupyter Lab.
 See Danielle's [intro-to-awk tutorial using nteract](https://mybinder.org/v2/gh/harvardinformatics/bioinformatics-coffee-hour/2020-04-14_intro-to-awk?urlpath=nteract/tree/intro-to-awk/index.ipynb) as an example).
@@ -5,7 +8,10 @@ See Danielle's [intro-to-awk tutorial using nteract](https://mybinder.org/v2/gh/
 ### RStudio
 TODO
 
-### Data files
+## Git Repo Protocol
+TODO
+
+## Data files
 Any data files that are committed to the git repo should be at most KBs (not MBs).
 To achieve this:
 - Subset data sets
